@@ -1,0 +1,101 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.label {
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.required {
+  color: #dc3545;
+}
+
+.dropZone {
+  border: 2px dashed #ddd;
+  border-radius: 4px;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #fafafa;
+}
+
+.dropZone:hover {
+  border-color: #4a90e2;
+  background-color: #f0f7ff;
+}
+
+.dropZone.dragging {
+  border-color: #4a90e2;
+  background-color: #e6f3ff;
+}
+
+.dropZone.error {
+  border-color: #dc3545;
+}
+
+.input {
+  display: none;
+}
+
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.hint {
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.fileInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.fileName {
+  flex: 1;
+  text-align: left;
+  font-weight: 500;
+  color: #333;
+  word-break: break-word;
+}
+
+.fileSize {
+  color: #666;
+  font-size: 0.875rem;
+}
+
+.removeButton {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  color: #dc3545;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.removeButton:hover {
+  background-color: #f8d7da;
+}
+
+.removeButton:focus {
+  outline: 2px solid #dc3545;
+  outline-offset: 2px;
+}
+
+.errorMessage {
+  margin-top: 0.25rem;
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+

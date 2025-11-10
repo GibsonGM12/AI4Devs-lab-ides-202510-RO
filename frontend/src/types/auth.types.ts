@@ -1,0 +1,17 @@
+export interface User {
+  id: number;
+  email: string;
+  name: string | null;
+  role: 'RECRUITER' | 'ADMIN';
+}
+
+export interface LoginRequest {
+  email: string;
+  password: string;
+}
+
+export interface LoginResponse {
+  token: string;
+  user: User;
+}
+
